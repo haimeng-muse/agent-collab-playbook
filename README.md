@@ -23,6 +23,11 @@
 | `templates/work-order.md` | Agent | 工单模板，派单时复制填写。 |
 | `templates/dispatch-ledger.md` | Agent | 派单台账模板，每单一行，一生可查。 |
 | `templates/review-checklist.md` | Agent | 评审清单模板，评审方逐条打判据。 |
+| `templates/acceptance-checklist.md` | Agent | 验收清单模板：冻结版本、干净检出、全量只跑一次、合并后核对代码一致。 |
+| `templates/deployment-checklist.md` | Agent | 部署清单模板：备份留最近三份、先验备份可用、重启后逐项冒烟、回滚点先写清。 |
+| `templates/case-file.md` | Agent | 案卷模板，每单办结留一页全貌。 |
+| `templates/heartbeat-checklist.md` | Agent | 心跳巡检清单模板：主人作息门控（可选）、在途单回收、轮末记账。 |
+| `templates/README.md` | Agent | 模板导览：一张单如何走完这套模板。 |
 
 ## 怎么用
 
